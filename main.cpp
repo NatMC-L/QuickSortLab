@@ -1,3 +1,15 @@
+/*
+Name: Natalia Meza Castaneda
+Date: 12-1-2026
+Assignment: Quick Sort Implementation 
+
+Description:
+This program implement the Quick Sort algorithm using 
+the divide-and-conqure approach. The Partiton function
+uses a midpoint as the pivot to divide the array, and 
+the QuickSort recursively sorts the resulting subarrays. 
+*/
+
 #include <iostream>
 #include <vector>
 #include <algorithm> // For std::swap
@@ -36,7 +48,7 @@ int Partition(std::vector<int>& numbers, int i, int k) {
 
     int pivot = numbers.at(i + (k - i) / 2);
 
-    while (low <= high) {
+    while (true) {
         while (numbers.at(low) < pivot) {
             ++low;
         }
